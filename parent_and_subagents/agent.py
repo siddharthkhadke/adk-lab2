@@ -19,8 +19,8 @@ from google.adk.apps.app import App
 
 load_dotenv()
 
-cloud_logging_client = google.cloud.logging.Client()
-cloud_logging_client.setup_logging()
+#cloud_logging_client = google.cloud.logging.Client()
+#cloud_logging_client.setup_logging()
 
 RETRY_OPTIONS = types.HttpRetryOptions(initial_delay=1, attempts=6)
 

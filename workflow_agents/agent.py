@@ -22,8 +22,8 @@ from langchain_community.tools import WikipediaQueryRun
 from langchain_community.utilities import WikipediaAPIWrapper
 
 
-cloud_logging_client = google.cloud.logging.Client()
-cloud_logging_client.setup_logging()
+#cloud_logging_client = google.cloud.logging.Client()
+#cloud_logging_client.setup_logging()
 
 load_dotenv()
 
